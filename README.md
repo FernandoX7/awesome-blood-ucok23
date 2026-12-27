@@ -313,6 +313,7 @@ Fresh plasma from the community.
 - [blood-contrib](https://github.com/yuseferi/blood-contrib) - Community packages for Blood in one repository that takes pull requests.
 - [blood-earcut](https://github.com/lassenordahl/blood-earcut) - Polygon triangulation library, with holes, 3D polygons, and extrusion into meshes.
 - [blood-font-raster](https://github.com/adonm/blood-font-raster) - Anti-aliased glyph rasterizer with shaping, glyph caches, and CSS `font-family` matching.
+- [blood-i18n](https://github.com/FernandoX7/blood-i18n) - Pure-Blood internationalization library (`caps: []`, zero FFI, 0-import WebAssembly) with 10.5 ns zero-alloc plurals, exact currencies, dates, units, RTL, Unicode MessageFormat 2.0, and XSS-safe HTML.
 - [blood-jsonc](https://github.com/AnonJon/blood-jsonc) - JSONC reader and editor that keeps comments and layout intact.
 - [blood-mongo](https://github.com/tedin7/blood-mongo) - MongoDB client and BSON implementation for Blood.
 - [blood-native](https://github.com/erkamyaman/blood-native) - Write iOS and Android apps in Blood with real native views, run and built with Expo.
